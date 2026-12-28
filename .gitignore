@@ -1,0 +1,30 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and local tooling
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated simulation runs (the curated summary is under results/full_run/)
+/quick_run/
+/full_run/
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.part
+
+# Logs and local environment files
+*.log
+.env
+.env.*
+.DS_Store

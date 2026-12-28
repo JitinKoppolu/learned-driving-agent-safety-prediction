@@ -1,0 +1,8 @@
+highway-env==1.12.2
+stable-baselines3==2.9.2
+gymnasium==1.4.0
+torch
+scikit-learn>=1.5
+numpy
+pandas
+scipy
