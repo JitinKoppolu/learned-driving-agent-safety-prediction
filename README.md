@@ -1,8 +1,5 @@
 # Predicting Crashes of Learned Driving Agents Under Traffic Changes
 
-**Research project in progress**  
-**Author:** Venkata Koppolu
-
 ## Overview
 
 This project studies whether the input representation used by a crash predictor affects how well it generalizes when surrounding traffic changes. Experiments use reinforcement-learning driving agents in the HighwayEnv simulator and compare learned crash predictors with a time-to-collision (TTC) baseline.
